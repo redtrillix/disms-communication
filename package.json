@@ -12,7 +12,7 @@
     "test": "jest"
   },
   "keywords": [],
-  "author": "",
+  "author": "redtrillix",
   "license": "MIT",
   "dependencies": {
     "discord.js": "^14.12.1",
